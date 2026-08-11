@@ -1,11 +1,11 @@
-# @ango/tools
+# @ango-tools/validate
 
 Biblioteca de validação de documentos e dados financeiros de Angola.
 
 ## Instalação
 
 ```bash
-npm install @ango/tools
+npm install @ango-tools/validate
 ```
 
 ## Uso
@@ -13,7 +13,7 @@ npm install @ango/tools
 ### Número de Bilhete de Identidade (BI)
 
 ```ts
-import { validateBI } from "@ango/tools/validate";
+import { validateBI } from "@ango-tools/validate";
 
 validateBI("123456789AB123");
 // { isValid: true, code: "VALID_NUM_BI" }
@@ -25,7 +25,7 @@ validateBI("123456789AB12");
 ### IBAN
 
 ```ts
-import { validateIban } from "@ango/tools/validate";
+import { validateIban } from "@ango-tools/validate";
 
 validateIban("AO32004000001234567891057");
 // {
@@ -43,7 +43,7 @@ validateIban("AO32004000001234567891057");
 ### Códigos bancários
 
 ```ts
-import { CODE_LIST } from "@ango/tools";
+import { CODE_LIST } from "@ango-tools/validate";
 
 CODE_LIST.AO.agency["0040"];
 // { code: "0040", swift: "BAIPAOLU", sname: "BAI", fname: "Banco Angolano de Investimento" }
@@ -53,8 +53,8 @@ CODE_LIST.AO.agency["0040"];
 
 | Importação | Função | Retorno |
 | --- | --- | --- |
-| `@ango/tools/validate` | `validateBI(value: string)` | `TypeValidationResponse` |
-| `@ango/tools/validate` | `validateIban(iban: string)` | `TypeValidationResponse & { details?: IbanInfo } \| null` |
+| `@ango-tools/validate` | `validateBI(value: string)` | `TypeValidationResponse` |
+| `@ango-tools/validate` | `validateIban(iban: string)` | `TypeValidationResponse & { details?: IbanInfo } \| null` |
 
 ## Desenvolvimento
 
