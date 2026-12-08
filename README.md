@@ -91,6 +91,7 @@ validatePhone("951234567");
 
 ```bash
 npm run build       # compila com tsup (ESM + CJS + tipos)
+npm run lint        # verifica estilo e regras com eslint
 npm test            # roda os testes (vitest)
 npm run typecheck   # verificação de tipos
 ```

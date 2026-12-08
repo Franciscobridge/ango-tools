@@ -1,4 +1,4 @@
-import { describe, it, expect, vi, beforeEach, test } from 'vitest';
+import { describe, expect, vi, beforeEach, test } from 'vitest';
 import { validateIban } from './iban';
 import { isValid } from '../../utils/iban/isValid';
 
