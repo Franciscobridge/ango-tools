@@ -49,12 +49,43 @@ CODE_LIST.AO.agency["0040"];
 // { code: "0040", swift: "BAIPAOLU", sname: "BAI", fname: "Banco Angolano de Investimento" }
 ```
 
+### Número de Telefone
+
+```ts
+import { validatePhone } from "@ango-tools/validate";
+
+validatePhone("+244 923 456 789");
+// {
+//   isValid: true,
+//   code: "VALID_PHONE",
+//   details: {
+//     operator: "unitel",
+//     prefix: "92",
+//     number: "923456789",
+//     international: "+244923456789"
+//   }
+// }
+
+validatePhone("951234567");
+// {
+//   isValid: true,
+//   code: "VALID_PHONE",
+//   details: {
+//     operator: "africell",
+//     prefix: "95",
+//     number: "951234567",
+//     international: "+244951234567"
+//   }
+// }
+```
+
 ## API
 
 | Importação | Função | Retorno |
 | --- | --- | --- |
 | `@ango-tools/validate` | `validateBI(value: string)` | `TypeValidationResponse` |
 | `@ango-tools/validate` | `validateIban(iban: string)` | `TypeValidationResponse & { details?: IbanInfo } \| null` |
+| `@ango-tools/validate` | `validatePhone(value: string)` | `TypeValidationResponse & { details?: PhoneInfo }` |
 
 ## Desenvolvimento
 
