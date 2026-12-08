@@ -1,6 +1,6 @@
 {
   "name": "@ango-tools/validator",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Biblioteca de validação de documentos e dados financeiros de Angola (BI, IBAN, etc.)",
   "author": "Mbuta Francisco <bridgefrancisco6@gmail.com>",
   "repository": {
